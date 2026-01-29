@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brilliant Institute of Engineering & Technology Portal</title>
+  <link rel="stylesheet" href="collage.css">
+</head>
+<body>
+  <div class="floating f1"></div>
+  <div class="floating f2"></div>
+
+  <header>
+    <div class="logo">Brilliant Institute of Engineering & Technology</div>
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+    <nav class="menu">
+      <a href="#home" class="active">Home</a>
+      <a href="#departments">Departments</a>
+      <a href="#admissions">Admissions</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Welcome to Brilliant Institute of Engineering & Technology</h1>
+    <p>Education is the passport to the future, for tomorrow belongs to those who prepare for it today</p>
+    <button class="btn" id="exploreBtn">Explore Departments</button>
+  </section>
+
+  <section id="departments">
+    <h2>Departments</h2>
+    <div class="departments" id="departmentContainer">
+      <div class="card">Computer Science</div>
+      <div class="card">Mechanical Engineering</div>
+      <div class="card">ECE</div>
+      <div class="card">Civil Engineering</div>
+    </div>
+  </section>
+
+  <section id="admissions">
+    <h2>Admissions</h2>
+    <p>Applications open <strong>Sept 10, 2025</strong> — last date <strong>Nov 15, 2025</strong>.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <div class="form-group">
+        <input type="text" required placeholder=" ">
+        <label>Your Name</label>
+      </div>
+      <div class="form-group">
+        <input type="email" required placeholder=" ">
+        <label>Your Email</label>
+      </div>
+      <div class="form-group">
+        <textarea rows="4" required placeholder=" "></textarea>
+        <label>Message</label>
+      </div>
+      <center>
+      <button class="btn" type="submit">Send Message</button>
+    </center>
+    </form>
+  </section>
+
+  <footer>© <span id="year"></span> Brilliant Institute of Engineering & Technology — All rights reserved.</footer>
+
+  <script src="collage.js"></script>
+ 
+</body>
+</html>
